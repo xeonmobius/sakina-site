@@ -1,4 +1,4 @@
-/* Shared layout for Sakina & Dharma static pages (zero JS, fast LCP, semantic HTML) */
+/* Layout for Sakina static pages (zero JS, fast LCP, semantic HTML) */
 :root {
   --bg-top: #000000;
   --bg-bottom: #002933;
@@ -14,21 +14,6 @@
   --orb-deep: #0a4e52;
   --shadow-glow: rgba(33, 158, 158, 0.42);
   --cta-ink: #031518;
-}
-
-body.theme-dharma {
-  --bg-top: #07060a;
-  --bg-bottom: #1b1014;
-  --accent: #e89b3c;
-  --accent-bright: #f7c57c;
-  --accent-soft: rgba(232, 155, 60, 0.13);
-  --accent-border: rgba(232, 155, 60, 0.34);
-  --text: #f5ede3;
-  --text-muted: #d2c3b3;
-  --orb-hi: #feeabe;
-  --orb-deep: #6b3b12;
-  --shadow-glow: rgba(232, 155, 60, 0.36);
-  --cta-ink: #1a0f04;
 }
 
 *, *::before, *::after {

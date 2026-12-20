@@ -1,4 +1,4 @@
-# Robots.txt for Sakina & Dharma (https://xeonmobius.github.io/sakina-site/)
+# Robots.txt for Sakina (https://xeonmobius.github.io/sakina-site/)
 # Explicitly allow search engines and AI/LLM search crawlers.
 
 User-agent: *
