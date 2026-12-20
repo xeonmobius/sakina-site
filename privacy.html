@@ -1,50 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sakina — Privacy Policy</title>
-<style>
-  :root { --bg1:#000000; --bg2:#002933; --accent:#21c7c7; --text:#e8f6f6; }
-  body { margin:0; font-family:-apple-system,"SF Pro Text",Helvetica,Arial,sans-serif;
-         background:linear-gradient(180deg,var(--bg1),var(--bg2)); color:var(--text);
-         line-height:1.65; padding:8vw 6vw; max-width:44rem; margin-inline:auto; }
-  h1 { font-size:2rem; letter-spacing:.02em; } h2 { color:var(--accent); margin-top:2.2rem; font-size:1.15rem; }
-  a { color:var(--accent); } strong{color:#fff;}
-  .disc { width:88px; height:88px; border-radius:50%; margin-bottom:1.4rem;
-          background:radial-gradient(circle at 38% 35%, #b9fbfb, var(--accent) 55%, #0a4e52 100%);
-          box-shadow:0 0 60px rgba(33,199,199,.45); }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sakina — Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Sakina: Muslim Screen Time. No account required, no ads, on-device Screen Time and Quran data, optional local-only location for Prayer Guard.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xeonmobius.github.io/sakina-site/privacy.html">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="disc"></div>
-<h1>Sakina<br><small style="font-weight:400;opacity:.75">Quran Screen Time — Privacy Policy</small></h1>
-<p><strong>Last updated:</strong> August 26, 2026</p>
-<p>Sakina helps you interrupt distracting apps with a moment of Quranic
-reflection. The short version of this policy: <strong>none of your data
-leaves your device.</strong></p>
+  <div class="wrap">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="brand-link" href="./">
+        <span class="disc-sm" aria-hidden="true"></span>
+        <span>Sakina</span>
+      </a>
+      <div class="nav-links">
+        <a href="./">Overview</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="dharma/">Dharma (Hindu)</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+    </nav>
 
-<h2>What we collect</h2>
-<p><strong>Nothing.</strong> The App has no accounts or sign-up, contains no
-analytics, tracking SDKs, or advertising, and makes no network requests from
-the app itself.</p>
+    <header class="hero">
+      <div class="disc" aria-hidden="true"></div>
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>Sakina &mdash; Privacy Policy</h1>
+      <p class="subtitle"><strong>Last updated:</strong> December 19, 2026</p>
+    </header>
 
-<h2>What stays on your device</h2>
-<p>Pause counts (reset daily), the apps you chose to guard, and app
-preferences are stored only in your device's local storage and are never
-transmitted by us.</p>
+    <section>
+      <p>Sakina helps you interrupt distracting apps and websites with a moment of Quranic reflection. The short version of this policy: <strong>no account, no ads, no sale of data, and your screen time habits stay on your device.</strong></p>
 
-<h2>Third-party services</h2>
-<p>The App works through Apple's Shortcuts app; automations you create are
-stored by Apple's Shortcuts system under your Apple ID, not by us. Quran
-translations included in the App are public-domain works (M.&nbsp;M.
-Pickthall).</p>
+      <h2>What stays on your device</h2>
+      <ul>
+        <li><strong>Guarded apps and websites:</strong> managed through Apple&rsquo;s Screen Time API (Family Controls). App tokens remain opaque and stay on your device.</li>
+        <li><strong>Pause counts, streaks, and preferences:</strong> stored locally in your device&rsquo;s app storage.</li>
+        <li><strong>Safari blocklists:</strong> evaluated locally on your device by Safari&rsquo;s content blocker.</li>
+        <li><strong>Scripture library:</strong> all 6,236 Quran ayat (Arabic and English) and Hadith quotes are bundled inside the app and work offline.</li>
+      </ul>
 
-<h2>Children</h2>
-<p>The App collects no data from anyone and displays no advertising. It is
-rated for ages 4+.</p>
+      <h2>Location (optional &mdash; Prayer Guard)</h2>
+      <p>If you choose to enable Prayer Guard, Sakina requests &ldquo;When In Use&rdquo; location permission solely to calculate your local daily prayer times on-device. <strong>Your location is never transmitted to us or any third party.</strong></p>
 
-<h2>Contact</h2>
-<p>Questions about this policy? Reach the developer through the App Store support page.</p>
-\1
+      <h2>Subscriptions &amp; billing</h2>
+      <p>Optional Sakina Pro subscriptions are processed by <strong>Apple (StoreKit)</strong> and validated anonymously via <strong>RevenueCat</strong> so entitlements sync across your devices and Apple Family Sharing. We do not receive your name, email address, or payment details.</p>
+
+      <h2>Analytics</h2>
+      <p>Sakina does not include advertising SDKs or cross-app tracking. Optional, privacy-respecting product diagnostics (if enabled in a build and opted in) are used strictly to improve app reliability and never include your guarded app names, browsing history, or personal identity. You can control analytics preferences inside the app.</p>
+
+      <h2>Children &amp; families</h2>
+      <p>Sakina contains no advertising and requires no account. Child Mode lets parents lock guard settings behind a local PIN on the child&rsquo;s device. Protection, not surveillance.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy? Reach the developer through the <a href="https://apps.apple.com/app/id6805654785" rel="noopener">Sakina App Store support page</a>.</p>
+    </section>
+
+    <footer>
+      <div>
+        <a href="./">Sakina Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="dharma/">Dharma (Hindu App)</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+      <div>&copy; 2026 Sakina &middot; iOS &amp; iPadOS</div>
+    </footer>
+  </div>
+</body>
 </html>

@@ -1,0 +1,345 @@
+/* Shared layout for Sakina & Dharma static pages (zero JS, fast LCP, semantic HTML) */
+:root {
+  --bg-top: #000000;
+  --bg-bottom: #002933;
+  --accent: #219e9e;
+  --accent-bright: #5ce1e1;
+  --accent-soft: rgba(33, 158, 158, 0.14);
+  --accent-border: rgba(33, 158, 158, 0.34);
+  --text: #e8f6f6;
+  --text-muted: #b3c9cc;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-border: rgba(255, 255, 255, 0.11);
+  --orb-hi: #ccf5f0;
+  --orb-deep: #0a4e52;
+  --shadow-glow: rgba(33, 158, 158, 0.42);
+  --cta-ink: #031518;
+}
+
+body.theme-dharma {
+  --bg-top: #07060a;
+  --bg-bottom: #1b1014;
+  --accent: #e89b3c;
+  --accent-bright: #f7c57c;
+  --accent-soft: rgba(232, 155, 60, 0.13);
+  --accent-border: rgba(232, 155, 60, 0.34);
+  --text: #f5ede3;
+  --text-muted: #d2c3b3;
+  --orb-hi: #feeabe;
+  --orb-deep: #6b3b12;
+  --shadow-glow: rgba(232, 155, 60, 0.36);
+  --cta-ink: #1a0f04;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg-top);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%) fixed;
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 56rem;
+  margin-inline: auto;
+  padding: 2rem clamp(1.25rem, 5vw, 3rem) 4rem;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--surface-border);
+  margin-bottom: 3rem;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+}
+
+.disc-sm {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, var(--orb-hi), var(--accent) 56%, var(--orb-deep) 100%);
+  box-shadow: 0 0 18px var(--shadow-glow);
+  flex-shrink: 0;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: 0.92rem;
+}
+
+.nav-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  color: var(--accent-bright);
+}
+
+.hero {
+  padding: 1rem 0 2.5rem;
+}
+
+.disc {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  background: radial-gradient(circle at 36% 32%, var(--orb-hi), var(--accent) 56%, var(--orb-deep) 100%);
+  box-shadow: 0 0 58px var(--shadow-glow);
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-bright);
+  margin: 0 0 0.75rem;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0 0 1rem;
+  color: #fff;
+}
+
+.subtitle {
+  font-size: clamp(1.05rem, 2.2vw, 1.28rem);
+  color: var(--text-muted);
+  max-width: 42rem;
+  margin: 0 0 1.75rem;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--cta-ink);
+}
+
+.btn-secondary {
+  background: var(--accent-soft);
+  color: var(--accent-bright);
+  border: 1px solid var(--accent-border);
+}
+
+.meta-note {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin: 0.5rem 0 0;
+}
+
+section {
+  margin-top: 3.25rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #fff;
+  letter-spacing: -0.01em;
+  margin: 0 0 1rem;
+}
+
+h3 {
+  font-size: 1.08rem;
+  color: var(--accent-bright);
+  margin: 1.4rem 0 0.45rem;
+}
+
+p {
+  margin: 0 0 1rem;
+  max-width: 46rem;
+}
+
+a {
+  color: var(--accent-bright);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 14px;
+  padding: 1.25rem 1.35rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+  font-size: 1.02rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.quote-box {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 1.2rem 1.4rem;
+  border-radius: 0 12px 12px 0;
+  margin: 1.5rem 0;
+  max-width: 44rem;
+}
+
+.quote-box .sacred {
+  font-size: 1.25rem;
+  line-height: 1.75;
+  color: #fff;
+  margin: 0 0 0.4rem;
+}
+
+.quote-box .ref {
+  font-size: 0.85rem;
+  color: var(--accent-bright);
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.94rem;
+  background: var(--surface);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.8rem 0.95rem;
+  border-bottom: 1px solid var(--surface-border);
+  vertical-align: top;
+}
+
+th {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.05);
+  font-weight: 600;
+}
+
+td {
+  color: var(--text-muted);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+ul, ol {
+  max-width: 46rem;
+  padding-left: 1.3rem;
+}
+
+li {
+  margin-bottom: 0.45rem;
+  color: var(--text-muted);
+}
+
+li strong {
+  color: #fff;
+}
+
+.faq-item {
+  border-top: 1px solid var(--surface-border);
+  padding: 1.15rem 0;
+}
+
+.faq-item:last-child {
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.faq-item h3 {
+  margin: 0 0 0.4rem;
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+footer {
+  margin-top: 4rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--surface-border);
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+footer a {
+  color: var(--text-muted);
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+footer a:hover {
+  color: var(--accent-bright);
+}

@@ -1,50 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sakina — Support</title>
-<style>
-  :root { --bg1:#000000; --bg2:#002933; --accent:#21c7c7; --text:#e8f6f6; }
-  body { margin:0; font-family:-apple-system,"SF Pro Text",Helvetica,Arial,sans-serif;
-         background:linear-gradient(180deg,var(--bg1),var(--bg2)); color:var(--text);
-         line-height:1.65; padding:8vw 6vw; max-width:44rem; margin-inline:auto; }
-  h1 { font-size:2rem; letter-spacing:.02em; } h2 { color:var(--accent); margin-top:2.2rem; font-size:1.15rem; }
-  a { color:var(--accent); } strong{color:#fff;}
-  .disc { width:88px; height:88px; border-radius:50%; margin-bottom:1.4rem;
-          background:radial-gradient(circle at 38% 35%, #b9fbfb, var(--accent) 55%, #0a4e52 100%);
-          box-shadow:0 0 60px rgba(33,199,199,.45); }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sakina — Support &amp; FAQ | Muslim Screen Time App for iPhone</title>
+  <meta name="description" content="Support guide, setup instructions, troubleshooting, and FAQ for Sakina: Muslim Screen Time, the Quran ayah app &amp; website blocker for iPhone and iPad.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://xeonmobius.github.io/sakina-site/support.html">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does Sakina work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sakina uses Apple's native Screen Time API (Family Controls) and an optional Safari content-blocker extension. When you open a guarded app or distracting website, a shield appears so you can pause, read a Quran ayah, complete a breathing or dhikr ritual, and choose consciously whether to continue."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Sakina need internet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. All 6,236 Quran ayat (Arabic and English) and Hadith quotes are stored inside the app so reflection pauses work completely offline."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I enable the Safari content blocker?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open iOS Settings, go to Apps -> Safari -> Extensions -> Sakina, and turn it on. You can then choose adult, social-media, or custom website blocklists inside Sakina."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does Prayer Guard work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you grant optional location permission, Sakina calculates local prayer times on your device to arm guard windows around daily prayers. Your location is never sent off your device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I manage or cancel my Sakina Pro subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Subscriptions are handled by Apple. Open iOS Settings -> your Apple Account -> Subscriptions -> Sakina to change or cancel your plan. You can also tap Restore Purchases inside Sakina on a new device or Family Sharing device."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-<div class="disc"></div>
-<h1>Sakina<br><small style="font-weight:400;opacity:.75">Quran Screen Time — Support</small></h1>
-<p>Pause before the scroll. An ayah greets you first.</p>
+  <div class="wrap">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="brand-link" href="./">
+        <span class="disc-sm" aria-hidden="true"></span>
+        <span>Sakina</span>
+      </a>
+      <div class="nav-links">
+        <a href="./">Overview</a>
+        <a href="support.html" aria-current="page">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="dharma/">Dharma (Hindu)</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+    </nav>
 
-<h2>How does Sakina work?</h2>
-<p>Sakina uses Apple's Shortcuts app (built into iOS). When you open a guarded
-app, a Shortcuts automation runs first and shows you a Quran ayah with a
-breathing pause — before the feed loads.</p>
+    <header class="hero">
+      <div class="disc" aria-hidden="true"></div>
+      <p class="eyebrow">Support &amp; Troubleshooting</p>
+      <h1>Sakina &mdash; Support</h1>
+      <p class="subtitle">Pause before the scroll. An ayah greets you first.</p>
+    </header>
 
-<h2>How do I set it up?</h2>
-<p>Onboarding walks you through it: choose your apps, then add one automation
-per app in Shortcuts (a guided, one-time setup of about a minute per app).</p>
+    <section>
+      <div class="faq-item">
+        <h3>How does Sakina work?</h3>
+        <p>Sakina uses Apple&rsquo;s native <strong>Screen Time API</strong> (Family Controls) and an optional <strong>Safari content-blocker extension</strong>. When you open a guarded app or distracting website, Sakina pauses the open with a Quran ayah and a chosen ritual (such as Breathe, Tasbih count, or Complete the ayah) so you can decide consciously to continue or step back.</p>
+      </div>
 
-<h2>Does Sakina block apps or spy on me?</h2>
-<p>Neither. Sakina never blocks anything in the background and never monitors
-your device. It is an interruption <strong>you</strong> configure, and it
-collects no data.</p>
+      <div class="faq-item">
+        <h3>How do I set it up?</h3>
+        <p>Onboarding walks you through granting Screen Time permission, picking the apps and sites that pull you away, and choosing your default guard ritual. Setup takes about a minute.</p>
+      </div>
 
-<h2>Does it need internet?</h2>
-<p>No. Verses are stored inside the app. Everything works offline.</p>
+      <div class="faq-item">
+        <h3>How do I enable the Safari content blocker?</h3>
+        <p>Open iOS <strong>Settings &rarr; Apps &rarr; Safari &rarr; Extensions &rarr; Sakina</strong> and toggle it ON. Inside Sakina you can enable adult, social-media, and custom domain blocklists.</p>
+      </div>
 
-<h2>How do I stop guarding an app?</h2>
-<p>Open Sakina → swipe the app left on "Your apps" → delete. Then remove its
-automation in the Shortcuts app.</p>
+      <div class="faq-item">
+        <h3>Does Sakina spy on me or read my messages?</h3>
+        <p>No. Apple&rsquo;s Screen Time API keeps app identity tokens private on-device. Sakina has no account, no ads, and does not transmit your guarded app list or browsing activity.</p>
+      </div>
 
-<h2>An automation stopped working.</h2>
-<p>Open Shortcuts → Automation → check that "Run Immediately" is ON and "Ask
-Before Running" is OFF for each Sakina automation. iOS updates can also reset
-permissions; re-enabling the automation fixes it.</p>
+      <div class="faq-item">
+        <h3>Does it work offline?</h3>
+        <p>Yes. All <strong>6,236 Quran ayat</strong> (Arabic and English) and Hadith quotes are stored inside the app. Everything works offline.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What are the guard rituals?</h3>
+        <p>Choose from <strong>Breathe</strong> (free &mdash; slow breath before opening), <strong>Complete the ayah</strong>, <strong>Tasbih count</strong> (33 taps), <strong>Hold</strong> (20-second steady hold), <strong>Focus</strong> (25-minute focus block), and <strong>Seal</strong> (strict block until you change it in Sakina).</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How does Prayer Guard work?</h3>
+        <p>When you allow optional location access, Sakina calculates your local prayer windows entirely on-device so guarded apps stay paused around Salah. Your location never leaves your phone.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I use Child Mode &amp; Family Sharing?</h3>
+        <p>Open Sakina &rarr; Settings &rarr; Child Mode to lock blocklists, Strict Mode, and guarded apps behind a parent PIN. Sakina Pro includes Apple <strong>Family Sharing</strong> for up to 5 family members at no extra cost &mdash; install Sakina on their device and tap Restore Purchases if needed.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I stop guarding an app?</h3>
+        <p>Open Sakina, edit your guarded apps selection, and uncheck the app. If Child Mode is enabled, enter your parent PIN first.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I manage or cancel my subscription?</h3>
+        <p>Open iOS <strong>Settings &rarr; your name (Apple Account) &rarr; Subscriptions &rarr; Sakina</strong>. Subscriptions are billed and managed exclusively by Apple. Use <strong>Restore Purchases</strong> in Sakina Settings after reinstalling or switching devices.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>My shield stopped showing after an iOS update.</h3>
+        <p>Open Sakina once and re-confirm Screen Time authorization in <strong>Settings &rarr; Screen Time</strong>. On iOS, toggling the Sakina app permission off and back on resets the extension cleanly.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Need more help?</h3>
+        <p>Download or leave feedback via the <a href="https://apps.apple.com/app/id6805654785" rel="noopener">Sakina App Store page</a>.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <a href="./">Sakina Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="dharma/">Dharma (Hindu App)</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
+      <div>&copy; 2026 Sakina &middot; iOS &amp; iPadOS</div>
+    </footer>
+  </div>
 </body>
 </html>
